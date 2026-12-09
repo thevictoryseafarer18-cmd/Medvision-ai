@@ -1,0 +1,1 @@
+Training produces mobilenet.keras, cnn.keras, their history JSON files and metrics.json here. No pretrained diagnostic checkpoint or evaluation is included. Do not commit patient data or large model artifacts.
